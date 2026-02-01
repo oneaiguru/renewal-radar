@@ -52,6 +52,7 @@ reports/*.md
 data/
 *.csv
 !exports/*.example.csv
+!data/mock*.csv
 
 # Config (user-specific, keep example)
 config/renewal_radar_mapping.json
